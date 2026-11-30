@@ -859,6 +859,7 @@ Fashion one,https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broa
 壹视界1,https://livepull-tcyzb.sztv.com.cn/live/YSZ_SHZM.m3u8
 壹视界2,https://livepull-tcyzb.sztv.com.cn/live/YSZ_SSCS.m3u8
 壹视界3,https://livepull-tcyzb.sztv.com.cn/live/YSZ_YSHC.m3u8
+壹视界4,https://livepull-tcyzb.sztv.com.cn/live/YSZ_regularlive.m3u8
 
 🏠揭阳IPTV,#genre#,DE=3
 
