@@ -830,6 +830,7 @@ FL,http://stream.mcquack.net/119/index.m3u8
 WFC,http://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
 Fashion one,https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/playlist.m3u8
 FashionTVFR,https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8
+FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
 🌏港澳台1,#genre#
 
