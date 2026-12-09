@@ -1146,6 +1146,13 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
 💃慢直播,#genre#
 
+东莞滨海公园,https://radio.sun0769.com/live/stream7.m3u8
+东莞南城三元路立交,https://radio.sun0769.com/dgrtv1/out3.m3u8
+云幕之上东莞美景,https://radio.sun0769.com/live/stream25.m3u8
+东江大桥24小时全景,https://radio.sun0769.com/live/stream19.m3u8
+俯瞰松湖烟雨,https://radio.sun0769.com/live/stream8.m3u8
+远眺虎门大桥,https://radio.sun0769.com/live/stream6.m3u8
+东莞鸿福路口,https://radio.sun0769.com/live/stream9.m3u8
 澎湃景区,https://play-a2.quklive.com/live/1765245429980053.m3u8
 上海陆家嘴,https://tftp4ge3drmt1go5nhcju8yzdrptpptwzc3jpq731h45mqpssqmudp7so.100ycdn.com/live-ws.kksmg.com/live/sdi5/playlist.m3u8?wsSession=8a15d23fe661e20e47cce670-177203770982085&wsIPSercert=832abf7ce82ccc02b32b56b105f24835&wsBindIP=2&wsserid=1168187559701054860
 上海魔都眼,https://tftp0gaa1hcjagozdcmttgyan45djq311475uf3issh5pchzgg55p.100ycdn.com/live-ws.kksmg.com/live/sdi6/playlist.m3u8?wsSession=5b0157b25e26fa5fbe3ebedf-177204125960201&wsIPSercert=832abf7ce82ccc02b32b56b105f24835&wsBindIP=2&wsserid=1168218615997031039
