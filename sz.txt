@@ -847,11 +847,6 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 南澳后宅海滨,https://media9.vgmcc.com:5097/HLS/live/MT_20250813100541800RQNdBik0tYBw/index.m3u8?encrypt=gqQg2eNrpY8T4a37n9GWeQ&expires=1783328261
 汕头小公园,https://media9.vgmcc.com:5089/HLS/live/MT_20260526222335461BwLEzGtdXkwt/index.m3u8?encrypt=KMQWQXU16ho0UZhMM_VCQQ&expires=1782201284
 汕头澄海区漳林古港,https://media9.vgmcc.com:5189/HLS/live/MT_20250813101830501afKzHrouUrfa/index.m3u8?encrypt=VcmCa6Vj5r2-inZt7Cg_Gw&expires=1782201197
-汕头濠江区北山湾,https://media9.vgmcc.com:5173/HLS/live/MT_20250128112931511VRHdz2PKwm76/index.m3u8?encrypt=dnNEgYo1ACj_jsTadO_WFA&expires=1782200736
-壹视界1,https://livepull-tcyzb.sztv.com.cn/live/YSZ_SHZM.m3u8
-壹视界2,https://livepull-tcyzb.sztv.com.cn/live/YSZ_SSCS.m3u8
-壹视界3,https://livepull-tcyzb.sztv.com.cn/live/YSZ_YSHC.m3u8
-壹视界4,https://livepull-tcyzb.sztv.com.cn/live/YSZ_regularlive.m3u8
 深圳市气象局1,https://weather.121.com.cn/data_cache/video/rt/files/video_209_202612181359.mp4
 深圳市气象局2,https://weather.121.com.cn/data_cache/video/rt/files/video_210_202612181359.mp4
 深圳市气象局3,https://weather.121.com.cn/data_cache/video/rt/files/video_106_202612181359.mp4
