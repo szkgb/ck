@@ -852,6 +852,17 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 壹视界2,https://livepull-tcyzb.sztv.com.cn/live/YSZ_SSCS.m3u8
 壹视界3,https://livepull-tcyzb.sztv.com.cn/live/YSZ_YSHC.m3u8
 壹视界4,https://livepull-tcyzb.sztv.com.cn/live/YSZ_regularlive.m3u8
+深圳市气象局1,https://weather.121.com.cn/data_cache/video/rt/files/video_209_202612181359.mp4
+深圳市气象局2,https://weather.121.com.cn/data_cache/video/rt/files/video_210_202612181359.mp4
+深圳市气象局3,https://weather.121.com.cn/data_cache/video/rt/files/video_106_202612181359.mp4
+深圳市气象局4,https://weather.121.com.cn/data_cache/video/rt/files/video_102_202612181359.mp4
+深圳市气象局5,https://weather.121.com.cn/data_cache/video/rt/files/video_100_202612181359.mp4
+深圳市气象局6,https://weather.121.com.cn/data_cache/video/rt/files/video_310_202612181359.mp4
+深圳市气象局7,ttps://weather.121.com.cn/data_cache/video/rt/files/video_105_202612181359.mp4
+深圳市气象局8,https://weather.121.com.cn/data_cache/video/rt/files/video_62_202612181359.mp4
+深圳市气象局9,https://weather.121.com.cn/data_cache/video/rt/files/video_702_202612181359.mp4
+深圳市气象局10,https://weather.121.com.cn/data_cache/video/rt/files/video_46_202612181359.mp4
+深圳市气象局11,https://weather.121.com.cn/data_cache/video/rt/files/video_502_202612181359.mp4
 
 🏠揭阳IPTV,#genre#,DE=3
 
