@@ -1119,6 +1119,7 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 💃b站直播,#genre#
 
 珠海城市风景,
+广州live,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=4775711&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_2ny1bu_S3nE7Lp_56oyd
 南迦巴瓦日照金山,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22297925&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_6zhyly_SC1ogbw_rsq33
 峨眉山金顶,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=24698531&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&tmshift=10&stream_name=live_6a5618_SjaD2Xw_xx60p
 大雪人中国青年报,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22524476&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_5d6lci_SrXE6Ej_1eoslt
