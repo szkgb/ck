@@ -1120,6 +1120,7 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
 珠海城市风景,
 雅丹地貌,
+景区联播,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=27407498&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_ye73855e4i_SOwPgf1_3hfy5
 长光奥闰观测站,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=1780366992&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_yx6cfcdj6x_SbbJvct_r8quw
 广州live,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=4775711&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_2ny1bu_S3nE7Lp_56oyd
 九寨沟景区,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=23608566&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_a2n98r_SEObdlQ_wxdhz
