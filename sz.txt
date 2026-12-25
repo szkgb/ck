@@ -1113,8 +1113,6 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 九寨沟景区,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=23608566&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_a2n98r_SEObdlQ_wxdhz
 南迦巴瓦日照金山,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=1994821649&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_895gka_SxwdvGK_k68
 峨眉山金顶,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=24698531&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&tmshift=10&stream_name=live_6a5618_SjaD2Xw_xx60p
-大雪人中国青年报,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22524476&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_5d6lci_SrXE6Ej_1eoslt
-哈尔滨大雪人海西晨报,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=24806444&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_b3cw5o_SvHFPI2_1hka4q
 平潭海景,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=29774&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_19589_332_SxkQpSu_c521e483
 直播地球,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22973029&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_1ike8q_SPvEnvK_wt3gc
 上海实况,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=1815226932&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_yx7l13lpl1_S2t2hbu_ohcla
