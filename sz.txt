@@ -1105,7 +1105,7 @@ FashionTVRU,http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 💃b站直播,#genre#
 
 珠海城市风景,
-雅丹地貌,
+雅丹地貌,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=1884960678&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_yx95e5vei2_SZ1UX3H_l0a6x
 万谷天文,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=25806423&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_7yks6t_SuKMiGq_q21g8
 Pandaful熊猫社区,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22220821&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_81n10g_SwcDEgL_1gp9x2
 南迦巴瓦海岬庄园,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=1994821649&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_895gka_SSH673X_k68
