@@ -1125,6 +1125,7 @@ Pandaful熊猫社区,https://api.live.bilibili.com/xlive/play-gateway/master/url
 西藏林芝索松村,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=23046729&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_r7e3cg_SZDdNLI_azw0k
 深圳湾live,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22172386&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_56cw09_Sy204Uf_14eg7x
 芬兰北极光,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=31050497&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_snrc4y_SlrISrl_t7zis
+北京国贸,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=1939977591&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_q73b6z_SN20lI5_i23
 北京朝阳大悦城,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=3291055&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_1dt5ep_SNFdOS8_1nld2
 泸沽湖隐缦星空酒店,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22694438&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_4aqk9l_SU9f5RN_1f1id
 美亚柏科大楼海景,https://api.live.bilibili.com/xlive/play-gateway/master/url?cid=22160228&mid=0&pt=web&p2p_type=1&net=0&free_type=0&build=0&feature=2&qn=0&drm_type=0,1,2,3&cam_id=0&stream_name=live_8zxx5j_SqQYKis_19umix
